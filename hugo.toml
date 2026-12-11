@@ -58,7 +58,7 @@ theme = 'PaperMod'
   # MODIFICAR AQUÍ: Pon tu URL exacta de LinkedIn cuando la personalices
   linkedinUrl = 'https://linkedin.com/in/santiago-martinez-granda'
   cvUrl = '/cv-santiago-martinez.pdf' # Coloca tu PDF dentro de la carpeta /static/
-  avatar = '/foto.jpg'                # Coloca tu foto dentro de la carpeta /static/
+  avatar = '/perfil.jpg'                # Coloca tu foto dentro de la carpeta /static/
 
   # Configuración Tema Claro / Oscuro de PaperMod
   defaultTheme = 'auto'
